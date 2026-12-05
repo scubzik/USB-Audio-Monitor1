@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'pl.gc.usbaudiomonitor'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'pl.gc.usbaudiomonitor'
+        minSdk 29
+        targetSdk 33
+        versionCode 1
+        versionName '1.0'
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }
+}
